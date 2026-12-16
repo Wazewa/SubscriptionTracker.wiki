@@ -90,11 +90,9 @@
 <summary><b>9. Приемка</b> · 6</summary>
 
 - [Оглавление раздела](https://github.com/Wazewa/SubscriptionTracker/wiki/%D0%9F%D1%80%D0%B8%D1%91%D0%BC%D0%BA%D0%B0)
-- [1. Обзор](https://github.com/Wazewa/SubscriptionTracker/wiki/%D0%9F%D1%80%D0%B8%D0%B5%D0%BC%D0%BA%D0%B0-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80)
-- [2. Аналитика](https://github.com/Wazewa/SubscriptionTracker/wiki/%D0%9F%D1%80%D0%B8%D0%B5%D0%BC%D0%BA%D0%B0-%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0)
-- [3. Архитектура и API](https://github.com/Wazewa/SubscriptionTracker/wiki/%D0%9F%D1%80%D0%B8%D0%B5%D0%BC%D0%BA%D0%B0-%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%B8-API)
-- [4. Тестирование](https://github.com/Wazewa/SubscriptionTracker/wiki/%D0%9F%D1%80%D0%B8%D0%B5%D0%BC%D0%BA%D0%B0-%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
-- [5. Процесс](https://github.com/Wazewa/SubscriptionTracker/wiki/%D0%9F%D1%80%D0%B8%D0%B5%D0%BC%D0%BA%D0%B0-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81)
-- [6. Релиз](https://github.com/Wazewa/SubscriptionTracker/wiki/%D0%9F%D1%80%D0%B8%D0%B5%D0%BC%D0%BA%D0%B0-%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7)
+- [1. Обзор продукта](https://github.com/Wazewa/SubscriptionTracker/wiki/%D0%9F%D1%80%D0%B8%D0%B5%D0%BC%D0%BA%D0%B0-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B0)
+- [2. Требования и проектирование](https://github.com/Wazewa/SubscriptionTracker/wiki/%D0%9F%D1%80%D0%B8%D0%B5%D0%BC%D0%BA%D0%B0-%D0%A2%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
+- [3. Архитектура и запуск]()
+- [4. Качество и релиз]()
 
 </details>
